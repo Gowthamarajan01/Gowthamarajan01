@@ -1,26 +1,75 @@
-<h1 align="center">Hi 👋, I'm Gowthamarajan Pommusamy</h1>
-<h3 align="center">A passionate UI/UX designer from India</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=gowthamarajan01&label=Profile%20views&color=0e75b6&style=flat" alt="gowthamarajan01" /> </p>
-
-- 🔭 I’m currently pursuing **Semi Final Year Electronics and Communication Engineering at VSB Engineering College**
-
-- 🌱 I’m currently learning **Frontend and also Backend**
-
-- 📫 How to reach me **alonergowtha@gmail.com**
-
-- 📄 Know about my experiences [https://docs.google.com/document/d/1L07lWE_s1mfsp1uB8SBOxcgTLGyND8Vg/edit?usp=drive_link&ouid=111486532169227073653&rtpof=true&sd=true](https://docs.google.com/document/d/1L07lWE_s1mfsp1uB8SBOxcgTLGyND8Vg/edit?usp=drive_link&ouid=111486532169227073653&rtpof=true&sd=true)
-
-- ⚡ Fun fact **I am Ambivert and Figurative Hunger on new things Learning**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/gowthamarajn p" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="gowthamarajn p" height="30" width="40" /></a>
-<a href="https://instagram.com/lonely_gowtham" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="lonely_gowtham" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/gowthamarajan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="gowthamarajan" height="30" width="40" /></a>
+<h1 align="center">Hi there, I'm Gowthamarajan 👋</h1>
+<p align="center">
+  <em>A passionate UI/UX Designer | Creative Thinker | Code Explorer</em>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=gowthamarajan01&show_icons=true&locale=en&layout=compact" alt="gowthamarajan01" /></p>
+### 🧑‍🎓 Academic Journey
+
+- 🎓 Pursuing B.E in Electronics and Communication Engineering  
+- 🧠 Deep interest in UI/UX Designing , FullStack Development and real-world problem solving  
+- 📚 Always upskilling through hands-on projects and learning new tech
+
+---
+
+### 🧑‍💻 About Me
+
+- 💻 I love turning ideas into real-world applications  
+- 🎯 Focused on building new project for real world  problems 
+- ✨ Passionate about UI/UX and crafting smooth user experiences  
+- ✍️ Im writing quotes in free times 
+
+---
+
+### ⚡ Tech Stack
+
+#### 💻 Frontend
+![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=000)
+![Material-UI](https://img.shields.io/badge/-MUI-007FFF?logo=mui&logoColor=fff)
+![HTML](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=fff)
+![CSS](https://img.shields.io/badge/-CSS3-1572B6?logo=css3)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=000)
+
+#### 🛠 Backend
+![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?logo=springboot)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=fff)
+![Express.js](https://img.shields.io/badge/-Express.js-000000?logo=express)
+
+#### 🗃 Database
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb)
+
+#### 🧪 Tools & Others
+![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?logo=visualstudiocode)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github)
+
+---
+
+---
+
+### 💡 My Interests
+
+- 🔗 REST APIs & Microservices  
+- 🎨 UI/UX & Animations  
+- 🌍 Community Platforms, Real-time Apps, Event Systems
+
+---
+
+### 🎉 Fun Facts About Me
+
+- 🧁 My creativity flows into both code and poems  
+- 🤓 I'm an introvert—but the right code or convo brings me out  
+- 🧩 I love cooking not only in food , also in codes 
+- 🌈 I think aesthetic UIs are just as important as powerful APIs
+
+---
+
+### 📬 Let's Connect!
+
+[![LinkedIn](https://www.linkedin.com/in/gowthamarajan-p-4a3a47320/)
+[![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white)](mailto:alonergowtha@gmail.com)
+
+---
+
+<p align="center">💖 Thanks for stopping by!</p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=HamsavardhanS&style=flat-square&color=blue" alt="profile views"/></p>
