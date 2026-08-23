@@ -15,7 +15,7 @@
 <br/>
 <sub>🎯 <b>Final-year B.E. — Electronics &amp; Communication Engineering</b> · V.S.B. Engineering College, Karur, Tamil Nadu</sub>
 <br/>
-<sub>📍 Coimbatore, Tamil Nadu, India &nbsp;|&nbsp; 🚀 Preparing for campus placements</sub>
+<sub>📍 Karur, Tamil Nadu, India &nbsp;|&nbsp; 🚀 Preparing for campus placements</sub>
 </td>
 </tr>
 </table>
