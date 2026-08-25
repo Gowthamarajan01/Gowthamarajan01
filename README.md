@@ -240,7 +240,7 @@ Additional repositories cover early-stage experiments and coursework.
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:8b5cf6&height=3&width=100%25" width="100%"/>
-
+<!--
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -287,6 +287,7 @@ Additional repositories cover early-stage experiments and coursework.
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8b5cf6,100:3b82f6&height=3&width=100%25" width="100%"/>
+-->
 
 ## 🎯 Current Focus
 
